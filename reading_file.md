@@ -4,4 +4,4 @@
 3. find where execution starts ,then go to functions 
 4.track data flow 
 5.Check error handling 
-6.Mental execution is this good?
+6.Mental execution : is this good?
